@@ -1,0 +1,130 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Calculator Card */
+.calculator {
+    background: #ffffff;
+    padding: 25px;
+    width: 340px;
+    border-radius: 15px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+.calculator h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+/* Input Fields */
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    font-size: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: 0.3s;
+}
+
+input:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78,115,223,0.4);
+}
+
+/* Buttons Grid */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 15px;
+}
+
+/* Common Button Style */
+button {
+    padding: 10px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* Arithmetic Operators */
+button:nth-child(1),
+button:nth-child(2),
+button:nth-child(3),
+button:nth-child(4) {
+    background-color: #4e73df;
+    color: white;
+}
+
+button:nth-child(1):hover,
+button:nth-child(2):hover,
+button:nth-child(3):hover,
+button:nth-child(4):hover {
+    background-color: #2e59d9;
+}
+
+/* Square & Cube */
+button:nth-child(5),
+button:nth-child(6) {
+    background-color: #36b9cc;
+    color: white;
+}
+
+button:nth-child(5):hover,
+button:nth-child(6):hover {
+    background-color: #2c9faf;
+}
+
+/* Clear Button */
+button:nth-child(7) {
+    background-color: #e74a3b;
+    color: white;
+}
+
+button:nth-child(7):hover {
+    background-color: #c0392b;
+}
+
+/* Result */
+#result {
+    margin-top: 18px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+input {
+    width: 50%;
+    padding: 12px 15px;
+    margin: 10px 0;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: all 0.3s ease;
+    background-color: #f9f9f9;
+    font-weight: 500;
+}
+
+/* Focus Effect */
+input:focus {
+    border-color: #4e73df;
+    background-color: #ffffff;
+    box-shadow: 0 0 8px rgba(78,115,223,0.4);
+}
+
+/* Placeholder Style */
+input::placeholder {
+    color: #999;
+    font-size: 14px;
+}
